@@ -84,6 +84,10 @@ IP addresses assigned to build VMs in Google data center (`us-central1` region):
 
     104.197.110.30
     104.197.145.181
+    35.206.120.21
+    35.209.105.60
+
+`35.206.120.21` and `35.209.105.60` are new. Builds in Google data center will start using them on **December 21, 2026**, and `104.197.110.30` and `104.197.145.181` will be retired after that. See [this update](/updates/2026/12/07/) for details.
 
 IP addresses assigned to build VMs in LiquidWeb data center (Lansing, MI):
 
