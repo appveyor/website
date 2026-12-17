@@ -13,6 +13,8 @@ title: Software pre-installed on macOS build VMs
 
 The history of macOS image updates can be found [here](/updates/).
 
+The `macos` image is `macos-sequoia`.
+
 <div class="row">
     <div class="columns medium-4">
         <ul>
@@ -45,7 +47,7 @@ The history of macOS image updates can be found [here](/updates/).
 <table class="software-list">
     <tr>
         <th>Software installed / Build worker image</th>
-        <th class="rotate"><span>macos-sequoia (macos)</span></th>
+        <th class="rotate"><span>macos-sequoia</span></th>
         <th class="rotate"><span>macos-sonoma</span></th>
         <th class="rotate"><span>macos-ventura</span></th>
     </tr>
@@ -53,7 +55,7 @@ The history of macOS image updates can be found [here](/updates/).
         <th id="operating-system" class="section" colspan="4">Operating system</th>
     </tr>
     <tr><td>macOS 15.8.3 "Sequoia"</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
-    <tr><td>macOS 14.2.1 "Sonoma"</td><td class="no"></td><td class="yes"></td><td class="no"></td></tr>
+    <tr><td>macOS 14.8.3 "Sonoma"</td><td class="no"></td><td class="yes"></td><td class="no"></td></tr>
     <tr><td>macOS 13.6.4 "Ventura"</td><td class="no"></td><td class="no"></td><td class="yes"></td></tr>
     <tr>
         <th id="powershell" class="section" colspan="4">PowerShell</th>
