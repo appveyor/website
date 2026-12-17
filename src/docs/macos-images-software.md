@@ -13,6 +13,8 @@ title: Software pre-installed on macOS build VMs
 
 The history of macOS image updates can be found [here](/updates/).
 
+The `macos` image is `macos-sequoia`.
+
 <div class="row">
     <div class="columns medium-4">
         <ul>
@@ -45,78 +47,83 @@ The history of macOS image updates can be found [here](/updates/).
 <table class="software-list">
     <tr>
         <th>Software installed / Build worker image</th>
+        <th class="rotate"><span>macos-sequoia</span></th>
         <th class="rotate"><span>macos-sonoma</span></th>
         <th class="rotate"><span>macos-ventura</span></th>
-        <th class="rotate"><span>macos-monterey</span></th>
     </tr>
     <tr>
         <th id="operating-system" class="section" colspan="4">Operating system</th>
     </tr>
-    <tr>
-        <td>macOS 14.2.1 "Sonoma"</td>
-        <td class="yes"></td><td class="no"></td><td class="no"></td>
-    </tr>
-    <tr>
-        <td>macOS 13.6.4 "Ventura"</td>
-        <td class="no"></td><td class="yes"></td><td class="no"></td>
-    </tr>
-    <tr>
-        <td>macOS 12.7.3 "Monterey"</td>
-        <td class="no"></td><td class="no"></td><td class="yes"></td>
-    </tr>
+    <tr><td>macOS 15.8.3 "Sequoia"</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>macOS 14.8.3 "Sonoma"</td><td class="no"></td><td class="yes"></td><td class="no"></td></tr>
+    <tr><td>macOS 13.6.4 "Ventura"</td><td class="no"></td><td class="no"></td><td class="yes"></td></tr>
     <tr>
         <th id="powershell" class="section" colspan="4">PowerShell</th>
     </tr>
-    <tr><td>PowerShell Core 7.4.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>PowerShell 7.7.1</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>PowerShell Core 7.4.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- Version control systems -->
     <tr>
         <th id="version-control-systems" class="section" colspan="4">Version control systems</th>
     </tr>
-    <tr>
-        <td>Git 2.43.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td>
-    </tr>
-    <tr>
-        <td>Git Large File Storage (Git LFS) 3.4.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td>
-    </tr>
-    <tr><td>Mercurial 6.6.2</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Subversion 1.14.3</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Git 2.56.1</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Git 2.43.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Git Large File Storage (Git LFS) 3.8.1</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Git Large File Storage (Git LFS) 3.4.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Mercurial 7.2.6</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Mercurial 6.6.2</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Subversion 1.15.0</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Subversion 1.14.3</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- XCode -->
     <tr>
         <th id="xcode" class="section" colspan="4">XCode</th>
     </tr>
-    <tr><td>XCode 15.2</td><td class="yes"></td><td class="yes"></td><td class="no"></td></tr>
-    <tr><td>XCode 14.3</td><td class="yes"></td><td class="yes"></td><td class="no"></td></tr>
-    <tr><td>XCode 14.2</td><td class="no"></td><td class="no"></td><td class="yes"></td></tr>
-    <tr><td>XCode 13.4.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>XCode 26.3 (default on <code>macos-sequoia</code>)</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>XCode 16.4</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>XCode 15.2</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>XCode 14.3</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>XCode 13.4.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- .NET Framework -->
     <tr>
         <th id="net-framework" class="section" colspan="4">.NET Framework</th>
     </tr>
-    <tr><td>.NET Core SDK 8.0.101</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>.NET Core SDK 7.0.405</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>.NET Core SDK 6.0.418</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>.NET Core SDK 3.1.426</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>.NET SDK 10.0.405</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>.NET SDK 9.0.321</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>.NET SDK 8.0.428</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>.NET Core SDK 8.0.101</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>.NET Core SDK 7.0.405</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>.NET SDK 6.0.428</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>.NET Core SDK 6.0.418</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>.NET Core SDK 3.1.426</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- Node.js -->
     <tr>
         <th id="node-js" class="section" colspan="4">Node.js</th>
     </tr>
-    <tr><td>Node Version Manager (<code>nvm</code>) 0.35.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 21.6.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 20.11.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 19.9.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 18.19.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 14.21.3</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 10.24.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Node.js 8.17.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node Version Manager (<code>nvm</code>) 0.42.0</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Node Version Manager (<code>nvm</code>) 0.35.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 26.15.0</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Node.js 24.24.0 (default on <code>macos-sequoia</code>)</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Node.js 22.24.0</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Node.js 21.6.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 20.20.2</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Node.js 20.11.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 19.9.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 18.20.8</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Node.js 18.19.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 14.21.3</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 10.24.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Node.js 8.17.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- Java -->
     <tr>
         <th id="java" class="section" colspan="4">Java</th>
     </tr>
+    <tr><td>Temurin 25</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
     <tr><td>Temurin 21</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Temurin 20</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Temurin 19</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Temurin 18</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Temurin 20</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Temurin 19</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Temurin 18</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <tr><td>Temurin 17</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Temurin 11</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
     <!-- Go -->
     <tr>
         <th id="golang" class="section" colspan="4">Go (Golang)</th>
@@ -125,18 +132,40 @@ The history of macOS image updates can be found [here](/updates/).
     <tr>
         <td>
             <ul>
+                <li>Go 1.27.5</li>
+                <li>Go 1.26.12</li>
+            </ul>
+        </td>
+        <td class="yes"></td><td class="no"></td><td class="no"></td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
                 <li>Go 1.21.6</li>
                 <li>Go 1.20.13</li>
                 <li>Go 1.19.13</li>
             </ul>
         </td>
-        <td class="yes"></td><td class="yes"></td><td class="yes"></td>
+        <td class="no"></td><td class="yes"></td><td class="yes"></td>
     </tr>
     <!-- Ruby -->
     <tr>
         <th id="ruby" class="section" colspan="4">Ruby</th>
     </tr>
-    <tr><td>Ruby Version Manager (<code>rvm</code>) 1.29.10<br><br>Switching between Ruby versions: <code>rvm use &lt;version&gt;</code></td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Ruby Version Manager (<code>rvm</code>) 1.29.12 (master)<br><br>Switching between Ruby versions: <code>rvm use &lt;version&gt;</code></td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Ruby Version Manager (<code>rvm</code>) 1.29.10<br><br>Switching between Ruby versions: <code>rvm use &lt;version&gt;</code></td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr>
+        <td>
+            <ul>
+                <li>Ruby 4.0.10</li>
+                <li>Ruby 3.4.13</li>
+                <li>Ruby 3.3.14</li>
+                <li>Ruby 3.2.11</li>
+                <li>Ruby 3.1.7</li>
+            </ul>
+        </td>
+        <td class="yes"></td><td class="no"></td><td class="no"></td>
+    </tr>
     <tr>
         <td>
             <ul>
@@ -148,17 +177,23 @@ The history of macOS image updates can be found [here](/updates/).
                 <li>Ruby 2.7.8</li>
             </ul>
         </td>
-        <td class="yes"></td><td class="yes"></td><td class="yes"></td>
+        <td class="no"></td><td class="yes"></td><td class="yes"></td>
     </tr>
     <!-- Python -->
     <tr>
         <th id="python" class="section" colspan="4">Python</th>
     </tr>
-    <tr><td>Python 3.12.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Python 3.11.7</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Python 3.10.13</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Python 3.9.18</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Python 3.8.18</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Python 3.14.11</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Python 3.13.18</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Python 3.12.16</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Python 3.12.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Python 3.11.18</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Python 3.11.7</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Python 3.10.22</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Python 3.10.13</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Python 3.9.25</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Python 3.9.18</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Python 3.8.18</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <tr><td>Python 2.7.18</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- Qt -->
     <tr>
@@ -187,24 +222,29 @@ The history of macOS image updates can be found [here](/updates/).
     <tr>
         <th id="compilers" class="section" colspan="4">Compilers</th>
     </tr>
-    <tr><td>CMake 3.28.1</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>GCC 12</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>GCC 11</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>GCC 10</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>CMake 4.5.1</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>CMake 3.28.1</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>GCC 16</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>GCC 12</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>GCC 11</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>GCC 10</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- Simulators -->
     <tr>
         <th id="simulators" class="section" colspan="4">Simulators</th>
     </tr>
-    <tr><td>iOS 17.2</td><td class="yes"></td><td class="yes"></td><td class="no"></td></tr>
-    <tr><td>tvOS 17.2</td><td class="yes"></td><td class="yes"></td><td class="no"></td></tr>
-    <tr><td>watchOS 10.2</td><td class="yes"></td><td class="yes"></td><td class="no"></td></tr>
-    <tr><td>iOS 16.1</td><td class="no"></td><td class="no"></td><td class="yes"></td></tr>
-    <tr><td>tvOS 16.1</td><td class="no"></td><td class="no"></td><td class="yes"></td></tr>
-    <tr><td>watchOS 9.1</td><td class="no"></td><td class="no"></td><td class="yes"></td></tr>
+    <tr><td>iOS 26.3</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>tvOS 26.2</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>watchOS 26.2</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>iOS 18.5</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>iOS 17.2</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>tvOS 17.2</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>watchOS 10.2</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
     <!-- Tools -->
     <tr>
         <th id="tools" class="section" colspan="4">Tools</th>
     </tr>
-    <tr><td>Homebrew 4.2.7</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
-    <tr><td>Curl 8.6.0</td><td class="yes"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Homebrew 7.0.21</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Homebrew 4.2.7</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
+    <tr><td>Curl 8.24.0</td><td class="yes"></td><td class="no"></td><td class="no"></td></tr>
+    <tr><td>Curl 8.6.0</td><td class="no"></td><td class="yes"></td><td class="yes"></td></tr>
 </table>
