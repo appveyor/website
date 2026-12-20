@@ -60,7 +60,7 @@ AppVeyor Host Agent is a lightweight service running on your macOS machine that 
 
 Using `brew` tool install the latest AppVeyor Host Agent with your `<host-authorization-token>` and AppVeyor URL (if connecting to a self-hosted AppVeyor Server installation):
 
-    HOMEBREW_HOST_AUTH_TKN=<host-authorization-token> HOMEBREW_APPVEYOR_URL=https://ci.appveyor.com brew install appveyor/brew/appveyor-host-agent
+    HOMEBREW_HOST_TKN=<host-authorization-token> HOMEBREW_APPVEYOR_URL=https://ci.appveyor.com brew install appveyor/brew/appveyor-host-agent
 
 Start Host Agent service:
 

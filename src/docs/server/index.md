@@ -29,7 +29,7 @@ If you are going to deploy your AppVeyor Server in a cloud we recommend Azure, a
 
 ### Linux
 
-AppVeyor Server was tested on Ubuntu 16.04 and 18.04 only, but, potentially, can be installed on [any Linux distro supported by .NET Core](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x#supported-linux-versions).
+AppVeyor Server can be installed on Ubuntu 22.04 or above and on [other 64-bit Linux distros supported by .NET 10](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md).
 
 AppVeyor Server is so lightweight that it feels perfectly fine on $10/month DigitalOcean droplet or other "cheap" Linux VM in any cloud.
 
@@ -85,7 +85,7 @@ Once the installation is complete, open a web browser and navigate to `http://<s
 
 ### macOS
 
-AppVeyor Server can be installed on macOS 10.13 "High Sierra" and later versions.
+AppVeyor Server can be installed on macOS 15 "Sequoia" and later versions.
 
 Install [Homebrew package manager](https://brew.sh/) if not already installed.
 
