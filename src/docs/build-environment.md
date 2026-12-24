@@ -82,12 +82,10 @@ Private build clouds can be enabled upon request. Please [let us know](mailto:te
 
 IP addresses assigned to build VMs in Google data center (`us-central1` region):
 
-    104.197.110.30
-    104.197.145.181
     35.206.120.21
     35.209.105.60
 
-`35.206.120.21` and `35.209.105.60` are new. Builds in Google data center will start using them on **December 21, 2026**, and `104.197.110.30` and `104.197.145.181` will be retired after that. See [this update](/updates/2026/12/07/) for details.
+Builds in Google data center have used these addresses since December 20, 2026. The previous addresses `104.197.110.30` and `104.197.145.181` are retired and can be removed from your allow lists. See [this update](/updates/2026/12/07/) for details.
 
 IP addresses assigned to build VMs in LiquidWeb data center (Lansing, MI):
 
