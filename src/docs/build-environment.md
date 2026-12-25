@@ -132,6 +132,9 @@ IP addresses of AppVeyor macOS VMs:
 IP address of AppVeyor Cloud in Azure data center (`West US` region) - when deploying with "Environments":
 
     138.91.141.243
+    20.237.223.241
+
+`20.237.223.241` is new. AppVeyor Cloud will start using it in **late February 2027**, and `138.91.141.243` will be retired after that. See [this update](/updates/2026/12/25/) for details.
 
 The full list of IP addresses is maintained in a [JSON file](/ips.json) that can be used in automation scenarios.
 
